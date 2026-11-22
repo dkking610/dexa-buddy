@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <defs>
+    <filter id="sh" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#5e2d24" flood-opacity="0.16"/>
+    </filter>
+    <filter id="cs" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#52261e" flood-opacity="0.18"/>
+    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffede1"/>
+      <stop offset="55%" stop-color="#ffe6ec"/>
+      <stop offset="100%" stop-color="#fff4d9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="600" fill="url(#bg)"/>
+
+  <!-- Floating Colorful Musical Notes -->
+  <g filter="url(#cs)">
+    <g transform="translate(110 86) rotate(-12)">
+      <ellipse cx="18" cy="64" rx="18" ry="13" fill="#8b66f2"/>
+      <rect x="30" y="10" width="9" height="56" rx="4" fill="#8b66f2"/>
+      <path d="M34 10 q28 4 28 24 q-14-8-28-6z" fill="#8b66f2"/>
+    </g>
+    <g transform="translate(744 92) rotate(11)">
+      <ellipse cx="16" cy="58" rx="15" ry="11" fill="#ff6f61"/>
+      <ellipse cx="62" cy="50" rx="15" ry="11" fill="#ff6f61"/>
+      <rect x="26" y="10" width="8" height="48" rx="4" fill="#ff6f61"/>
+      <rect x="72" y="2" width="8" height="48" rx="4" fill="#ff6f61"/>
+      <polygon points="26,10 80,0 80,14 26,24" fill="#ff6f61"/>
+    </g>
+    <circle cx="448" cy="76" r="10" fill="#ffbe32"/>
+    <circle cx="486" cy="96" r="7" fill="#2cc29d"/>
+    <circle cx="806" cy="488" r="12" fill="#47a7ea"/>
+  </g>
+
+  <!-- Rainbow Paper Xylophone -->
+  <g transform="translate(106 168) rotate(-6 230 130)" filter="url(#sh)">
+    <!-- Wooden frame rails -->
+    <polygon points="18,92 436,52 442,76 24,116" fill="#d9a56e"/>
+    <polygon points="18,214 436,246 430,270 12,238" fill="#d9a56e"/>
+    <!-- 6 Colorful Xylophone Bars -->
+    <g filter="url(#cs)">
+      <rect x="32" y="26" width="54" height="248" rx="16" fill="#ff6b6b"/>
+      <rect x="100" y="40" width="54" height="220" rx="16" fill="#ff9e44"/>
+      <rect x="168" y="54" width="54" height="192" rx="16" fill="#ffd23f"/>
+      <rect x="236" y="68" width="54" height="164" rx="16" fill="#2cc29d"/>
+      <rect x="304" y="82" width="54" height="136" rx="16" fill="#47a7ea"/>
+      <rect x="372" y="96" width="54" height="108" rx="16" fill="#9a75f5"/>
+      <!-- Peg Dots -->
+      <g fill="#fff8eb">
+        <circle cx="59" cy="54" r="6"/><circle cx="59" cy="246" r="6"/>
+        <circle cx="127" cy="68" r="6"/><circle cx="127" cy="232" r="6"/>
+        <circle cx="195" cy="82" r="6"/><circle cx="195" cy="218" r="6"/>
+        <circle cx="263" cy="96" r="6"/><circle cx="263" cy="204" r="6"/>
+        <circle cx="331" cy="110" r="6"/><circle cx="331" cy="190" r="6"/>
+        <circle cx="399" cy="122" r="6"/><circle cx="399" cy="178" r="6"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Sunny Tambourine -->
+  <g transform="translate(650 226)" filter="url(#sh)">
+    <circle cx="0" cy="0" r="108" fill="#ffc43d"/>
+    <circle cx="0" cy="0" r="80" fill="#fffaf0"/>
+    <!-- Jingle discs -->
+    <g fill="#ff7c6e" filter="url(#cs)">
+      <circle cx="0" cy="-94" r="13"/>
+      <circle cx="81" cy="-47" r="13"/>
+      <circle cx="81" cy="47" r="13"/>
+      <circle cx="0" cy="94" r="13"/>
+      <circle cx="-81" cy="47" r="13"/>
+      <circle cx="-81" cy="-47" r="13"/>
+    </g>
+    <polygon points="0,-34 10,-10 36,-8 16,8 22,34 0,20 -22,34 -16,8 -36,-8 -10,-10" fill="#ffbe32"/>
+  </g>
+
+  <!-- Pair of Colorful Maracas -->
+  <g transform="translate(566 444) rotate(-26)" filter="url(#sh)">
+    <rect x="-11" y="28" width="22" height="84" rx="11" fill="#d9a56e"/>
+    <ellipse cx="0" cy="-14" rx="42" ry="52" fill="#2cc29d"/>
+    <path d="M-40 -14 Q0 6 40 -14" fill="none" stroke="#fff9eb" stroke-width="10"/>
+    <circle cx="-16" cy="-34" r="7" fill="#ffd23f"/>
+    <circle cx="16" cy="-34" r="7" fill="#ff6f61"/>
+    <circle cx="0" cy="10" r="7" fill="#ffd23f"/>
+  </g>
+  <g transform="translate(718 452) rotate(22)" filter="url(#sh)">
+    <rect x="-11" y="28" width="22" height="84" rx="11" fill="#d9a56e"/>
+    <ellipse cx="0" cy="-14" rx="42" ry="52" fill="#ff738a"/>
+    <path d="M-40 -14 Q0 6 40 -14" fill="none" stroke="#fff9eb" stroke-width="10"/>
+    <circle cx="-16" cy="-34" r="7" fill="#ffd23f"/>
+    <circle cx="16" cy="-34" r="7" fill="#47a7ea"/>
+    <circle cx="0" cy="10" r="7" fill="#ffd23f"/>
+  </g>
+
+  <!-- Wooden Mallet -->
+  <g transform="translate(278 492) rotate(-14)" filter="url(#cs)">
+    <rect x="-108" y="-7" width="176" height="14" rx="7" fill="#e0b27c"/>
+    <circle cx="72" cy="0" r="22" fill="#ff6b6b"/>
+  </g>
+</svg>

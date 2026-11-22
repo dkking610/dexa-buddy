@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <defs>
+    <filter id="sh" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#224066" flood-opacity="0.16"/>
+    </filter>
+    <filter id="cs" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#223d63" flood-opacity="0.18"/>
+    </filter>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dff1ff"/>
+      <stop offset="55%" stop-color="#e5ecff"/>
+      <stop offset="100%" stop-color="#f5e9ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="600" fill="url(#sky)"/>
+
+  <!-- Layered Pastel Rainbow behind Castle -->
+  <g filter="url(#sh)">
+    <path d="M130 470 A320 320 0 0 1 770 470" fill="none" stroke="#ff7c70" stroke-width="34" stroke-linecap="round"/>
+    <path d="M164 470 A286 286 0 0 1 736 470" fill="none" stroke="#ffc649" stroke-width="34" stroke-linecap="round"/>
+    <path d="M198 470 A252 252 0 0 1 702 470" fill="none" stroke="#45cba8" stroke-width="34" stroke-linecap="round"/>
+    <path d="M232 470 A218 218 0 0 1 668 470" fill="none" stroke="#5bb3f2" stroke-width="34" stroke-linecap="round"/>
+    <path d="M266 470 A184 184 0 0 1 634 470" fill="none" stroke="#a684f7" stroke-width="34" stroke-linecap="round"/>
+  </g>
+
+  <!-- Fluffy Felt Clouds -->
+  <g filter="url(#sh)" fill="#fffbf2">
+    <path d="M102 184 a36 36 0 0 1 66-14 a44 44 0 0 1 78 14 a30 30 0 0 1 4 60 H108 a30 30 0 0 1 -6-60z"/>
+    <path d="M640 162 a32 32 0 0 1 58-12 a40 40 0 0 1 72 12 a28 28 0 0 1 4 56 H646 a28 28 0 0 1 -6-56z"/>
+  </g>
+
+  <!-- Twinkling Golden Paper Stars -->
+  <g filter="url(#cs)" fill="#ffbe32">
+    <polygon points="190,94 196,110 214,112 200,122 204,140 190,130 176,140 180,122 166,112 184,110"/>
+    <polygon points="736,84 741,96 755,98 744,106 747,120 736,112 725,120 728,106 717,98 731,96"/>
+    <polygon points="450,58 456,74 474,76 460,86 464,104 450,94 436,104 440,86 426,76 444,74"/>
+  </g>
+
+  <!-- Soft Rolling Mint & Sage Paper Hills -->
+  <g filter="url(#sh)">
+    <ellipse cx="220" cy="560" rx="340" ry="118" fill="#8cd8ba"/>
+    <ellipse cx="690" cy="570" rx="360" ry="125" fill="#6ac9a8"/>
+  </g>
+
+  <!-- Fairytale Paper-Cutout Castle -->
+  <g filter="url(#sh)">
+    <!-- Left Tower -->
+    <rect x="272" y="276" width="84" height="218" rx="10" fill="#ffd97d"/>
+    <polygon points="262,282 314,192 366,282" fill="#ff786b"/>
+    <line x1="314" y1="192" x2="314" y2="152" stroke="#805e4c" stroke-width="5" stroke-linecap="round"/>
+    <polygon points="314,154 352,167 314,180" fill="#47a7ea"/>
+    <rect x="300" y="324" width="28" height="44" rx="14" fill="#fffaf0"/>
+
+    <!-- Right Tower -->
+    <rect x="544" y="276" width="84" height="218" rx="10" fill="#ffd97d"/>
+    <polygon points="534,282 586,192 638,282" fill="#9a75f5"/>
+    <line x1="586" y1="192" x2="586" y2="152" stroke="#805e4c" stroke-width="5" stroke-linecap="round"/>
+    <polygon points="586,154 624,167 586,180" fill="#ffbe32"/>
+    <rect x="572" y="324" width="28" height="44" rx="14" fill="#fffaf0"/>
+
+    <!-- Center Tall Keep -->
+    <rect x="386" y="218" width="128" height="276" rx="12" fill="#fff6e6"/>
+    <polygon points="374,224 450,124 526,224" fill="#ff84a1"/>
+    <line x1="450" y1="124" x2="450" y2="84" stroke="#805e4c" stroke-width="5" stroke-linecap="round"/>
+    <polygon points="450,86 492,100 450,114" fill="#2cc29d"/>
+
+    <!-- Front Battlement Wall -->
+    <path d="M332 346 h28 v-20 h32 v20 h36 v-20 h44 v20 h36 v-20 h32 v20 h28 v148 H332 Z" fill="#ffe4d6"/>
+
+    <!-- Arched Wooden Gate -->
+    <path d="M408 494 v-72 a42 42 0 0 1 84 0 v72 Z" fill="#a67251"/>
+    <line x1="450" y1="382" x2="450" y2="494" stroke="#82563a" stroke-width="4"/>
+    <circle cx="436" cy="446" r="5" fill="#ffd25a"/>
+    <circle cx="464" cy="446" r="5" fill="#ffd25a"/>
+
+    <!-- Upper Window -->
+    <path d="M430 296 v-26 a20 20 0 0 1 40 0 v26 Z" fill="#59b1f0"/>
+    <circle cx="450" cy="242" r="11" fill="#ffc038"/>
+  </g>
+</svg>

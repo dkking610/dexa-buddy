@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <defs>
+    <filter id="sh" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#174d44" flood-opacity="0.15"/>
+    </filter>
+    <filter id="cs" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#174d44" flood-opacity="0.16"/>
+    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e3f8f2"/>
+      <stop offset="55%" stop-color="#eaf4ff"/>
+      <stop offset="100%" stop-color="#fff6e0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="600" fill="url(#bg)"/>
+
+  <!-- Radial Pastel Color Swatch Fan (Left) -->
+  <g transform="translate(274 344)" filter="url(#sh)">
+    <g transform="rotate(-52)"><rect x="-42" y="-212" width="84" height="224" rx="18" fill="#ff7262"/></g>
+    <g transform="rotate(-30)"><rect x="-42" y="-212" width="84" height="224" rx="18" fill="#ffc23c"/></g>
+    <g transform="rotate(-8)"><rect x="-42" y="-212" width="84" height="224" rx="18" fill="#32c49e"/></g>
+    <g transform="rotate(14)"><rect x="-42" y="-212" width="84" height="224" rx="18" fill="#48a8eb"/></g>
+    <g transform="rotate(36)"><rect x="-42" y="-212" width="84" height="224" rx="18" fill="#9a75f5"/></g>
+    <g transform="rotate(58)"><rect x="-42" y="-212" width="84" height="224" rx="18" fill="#ff7fa2"/></g>
+    <circle cx="0" cy="-16" r="14" fill="#fffaf0" filter="url(#cs)"/>
+    <circle cx="0" cy="-16" r="6" fill="#d49e6a"/>
+  </g>
+
+  <!-- Crisp Stack of Printable A4 Sheets (Right) -->
+  <g transform="translate(476 112) rotate(3 150 180)" filter="url(#sh)">
+    <rect x="-14" y="14" width="260" height="330" rx="18" fill="#f3ebd8"/>
+    <rect width="260" height="330" rx="18" fill="#fffdf8"/>
+    <!-- Minimalist color top bar & card grid outline on sheet -->
+    <rect x="24" y="24" width="212" height="14" rx="7" fill="#48a8eb"/>
+    <rect x="24" y="54" width="126" height="10" rx="5" fill="#e2d9c8"/>
+    <rect x="24" y="84" width="98" height="102" rx="12" fill="#fff6e0" stroke="#e4cfa0" stroke-width="2" stroke-dasharray="6 5"/>
+    <circle cx="73" cy="135" r="24" fill="#ffbe32"/>
+    <rect x="138" y="84" width="98" height="102" rx="12" fill="#ffedf0" stroke="#f0b6c2" stroke-width="2" stroke-dasharray="6 5"/>
+    <polygon points="187,112 211,156 163,156" fill="#ff7262"/>
+    <rect x="24" y="202" width="98" height="102" rx="12" fill="#eaf8f3" stroke="#a6decb" stroke-width="2" stroke-dasharray="6 5"/>
+    <rect x="52" y="232" width="42" height="42" rx="9" fill="#32c49e"/>
+    <rect x="138" y="202" width="98" height="102" rx="12" fill="#f2ecff" stroke="#c4b2f0" stroke-width="2" stroke-dasharray="6 5"/>
+    <polygon points="187,226 194,244 214,246 198,258 202,276 187,266 172,276 176,258 160,246 180,244" fill="#9a75f5"/>
+    <!-- Coral Paperclip -->
+    <path d="M214 -12 v52 a14 14 0 0 1 -28 0 v-44 a9 9 0 0 1 18 0 v36" fill="none" stroke="#ff6b6b" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <!-- Natural Wooden Ruler (Bottom) -->
+  <g transform="translate(184 480) rotate(-3)" filter="url(#cs)">
+    <rect width="318" height="48" rx="10" fill="#e6be8a"/>
+    <g stroke="#a87c4b" stroke-width="3" stroke-linecap="round">
+      <line x1="34" y1="0" x2="34" y2="16"/>
+      <line x1="68" y1="0" x2="68" y2="11"/>
+      <line x1="102" y1="0" x2="102" y2="16"/>
+      <line x1="136" y1="0" x2="136" y2="11"/>
+      <line x1="170" y1="0" x2="170" y2="16"/>
+      <line x1="204" y1="0" x2="204" y2="11"/>
+      <line x1="238" y1="0" x2="238" y2="16"/>
+      <line x1="272" y1="0" x2="272" y2="11"/>
+    </g>
+  </g>
+</svg>

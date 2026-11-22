@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <defs>
+    <filter id="sh" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#5c2345" flood-opacity="0.16"/>
+    </filter>
+    <filter id="cs" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#4d1d3a" flood-opacity="0.18"/>
+    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffecf3"/>
+      <stop offset="55%" stop-color="#f5ecff"/>
+      <stop offset="100%" stop-color="#fff4e4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="600" fill="url(#bg)"/>
+
+  <!-- Decorative Golden Paper Stars & Confetti -->
+  <g filter="url(#cs)">
+    <polygon points="150,118 158,138 180,140 163,154 168,176 150,164 132,176 137,154 120,140 142,138" fill="#ffbe32"/>
+    <polygon points="752,132 758,146 774,148 762,158 766,174 752,165 738,174 742,158 730,148 746,146" fill="#ff738a"/>
+    <circle cx="118" cy="462" r="14" fill="#47a7ea"/>
+    <circle cx="792" cy="442" r="16" fill="#2cc29d"/>
+  </g>
+
+  <!-- Colorful Tabbed Keepsake Folders Fan -->
+  <g filter="url(#sh)">
+    <!-- Back Mint Folder -->
+    <g transform="translate(216 124) rotate(-6 220 180)">
+      <path d="M0 32 a24 24 0 0 1 24-24 h110 a18 18 0 0 1 16 10 l12 22 h278 a24 24 0 0 1 24 24 v252 a24 24 0 0 1 -24 24 H24 a24 24 0 0 1 -24-24 Z" fill="#5fd4b6"/>
+    </g>
+    <!-- Sky Blue Folder -->
+    <g transform="translate(226 150) rotate(-2 220 180)">
+      <path d="M0 32 a24 24 0 0 1 24-24 h220 a18 18 0 0 1 16 10 l12 22 h168 a24 24 0 0 1 24 24 v242 a24 24 0 0 1 -24 24 H24 a24 24 0 0 1 -24-24 Z" fill="#6bc0f5"/>
+    </g>
+    <!-- Peeking Cream Picture Cards -->
+    <g filter="url(#cs)">
+      <g transform="translate(292 98) rotate(-8 68 85)">
+        <rect width="136" height="170" rx="18" fill="#fffaf0"/>
+        <circle cx="68" cy="70" r="30" fill="#ffbe32"/>
+      </g>
+      <g transform="translate(454 94) rotate(7 68 85)">
+        <rect width="136" height="170" rx="18" fill="#fffaf0"/>
+        <path d="M68 98 C34 74 34 42 54 42 C62 42 66 48 68 54 C70 48 74 42 82 42 C102 42 102 74 68 98 Z" fill="#ff6b81"/>
+      </g>
+    </g>
+    <!-- Marigold Yellow Folder -->
+    <g transform="translate(230 198) rotate(1.5 220 170)">
+      <path d="M0 32 a24 24 0 0 1 24-24 h310 a18 18 0 0 1 16 10 l12 22 h78 a24 24 0 0 1 24 24 v218 a24 24 0 0 1 -24 24 H24 a24 24 0 0 1 -24-24 Z" fill="#ffd25a"/>
+    </g>
+    <!-- Front Coral-Rose Keepsake Box Pocket -->
+    <g transform="translate(222 258)">
+      <rect width="456" height="236" rx="28" fill="#ff7c8c"/>
+      <rect x="24" y="24" width="408" height="188" rx="18" fill="none" stroke="#ffadb7" stroke-width="3" stroke-dasharray="10 8"/>
+      <!-- Center Cream Label Plaque with Heart Emblem -->
+      <rect x="138" y="68" width="180" height="96" rx="20" fill="#fffaf0" filter="url(#cs)"/>
+      <path d="M228 140 C196 116 196 86 214 86 C222 86 226 92 228 98 C230 92 234 86 242 86 C260 86 260 116 228 140 Z" fill="#8b66f2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <defs>
+    <filter id="sh" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#40296e" flood-opacity="0.16"/>
+    </filter>
+    <filter id="cs" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#40296e" flood-opacity="0.18"/>
+    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4e0"/>
+      <stop offset="50%" stop-color="#ffecf2"/>
+      <stop offset="100%" stop-color="#eee8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="600" fill="url(#bg)"/>
+
+  <!-- Floating Idea Cards radiating from Open Storybook -->
+  <g filter="url(#cs)">
+    <!-- Left Coral Card -->
+    <g transform="translate(114 96) rotate(-14 64 78)">
+      <rect width="128" height="156" rx="20" fill="#fffdf8"/>
+      <circle cx="64" cy="78" r="34" fill="#ff7262"/>
+      <circle cx="64" cy="78" r="16" fill="#ffd25a"/>
+    </g>
+    <!-- Center Top Rainbow Card -->
+    <g transform="translate(382 48) rotate(-2 68 78)">
+      <rect width="136" height="156" rx="20" fill="#fffdf8"/>
+      <path d="M26 106 A42 42 0 0 1 110 106" fill="none" stroke="#ff6f61" stroke-width="12" stroke-linecap="round"/>
+      <path d="M38 106 A30 30 0 0 1 98 106" fill="none" stroke="#ffc23c" stroke-width="12" stroke-linecap="round"/>
+      <path d="M50 106 A18 18 0 0 1 86 106" fill="none" stroke="#32c49e" stroke-width="12" stroke-linecap="round"/>
+    </g>
+    <!-- Right Sky Card -->
+    <g transform="translate(652 96) rotate(13 64 78)">
+      <rect width="128" height="156" rx="20" fill="#fffdf8"/>
+      <path d="M64 36 C86 68 92 86 92 98 A28 28 0 0 1 36 98 C36 86 42 68 64 36 Z" fill="#48a8eb"/>
+    </g>
+  </g>
+
+  <!-- Sparkling Paper Stars & Confetti Dots -->
+  <g filter="url(#cs)">
+    <polygon points="298,118 306,138 328,140 311,154 316,176 298,164 280,176 285,154 268,140 290,138" fill="#ffbe32"/>
+    <polygon points="598,112 605,128 624,130 609,142 613,160 598,150 583,160 587,142 572,130 591,128" fill="#9a75f5"/>
+    <circle cx="242" cy="242" r="11" fill="#32c49e"/>
+    <circle cx="654" cy="246" r="12" fill="#ff7fa2"/>
+    <circle cx="450" cy="246" r="9" fill="#48a8eb"/>
+  </g>
+
+  <!-- Open Sky-Blue Linen Storybook -->
+  <g transform="translate(178 278)" filter="url(#sh)">
+    <rect x="0" y="24" width="544" height="226" rx="24" fill="#4b9fe1"/>
+    <!-- Left Page -->
+    <path d="M22 20 Q150 0 272 28 V224 Q150 198 22 218 Z" fill="#fffdf7"/>
+    <!-- Right Page -->
+    <path d="M522 20 Q394 0 272 28 V224 Q394 198 522 218 Z" fill="#fbf4e6"/>
+    <!-- Terracotta Coral Bookmark Ribbon -->
+    <polygon points="262,24 282,24 282,256 272,240 262,256" fill="#ff6b6b"/>
+    <!-- Minimalist page lines -->
+    <g fill="#e5d9c5">
+      <rect x="64" y="72" width="144" height="10" rx="5"/>
+      <rect x="64" y="98" width="122" height="10" rx="5"/>
+      <rect x="64" y="124" width="136" height="10" rx="5"/>
+      <rect x="332" y="72" width="144" height="10" rx="5"/>
+      <rect x="332" y="98" width="118" height="10" rx="5"/>
+      <rect x="332" y="124" width="132" height="10" rx="5"/>
+    </g>
+  </g>
+</svg>

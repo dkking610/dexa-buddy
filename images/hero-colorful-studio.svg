@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" width="920" height="620">
+  <defs>
+    <filter id="drop" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#35255e" flood-opacity="0.16"/>
+    </filter>
+    <filter id="cut" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#35255e" flood-opacity="0.16"/>
+    </filter>
+    <linearGradient id="bookCoral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff7e72"/>
+      <stop offset="100%" stop-color="#e8584d"/>
+    </linearGradient>
+    <linearGradient id="bookSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5db8f5"/>
+      <stop offset="100%" stop-color="#348ed6"/>
+    </linearGradient>
+    <linearGradient id="cupGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffd559"/>
+      <stop offset="65%" stop-color="#f7b931"/>
+      <stop offset="100%" stop-color="#e39d1b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Floating Background Paper Shapes -->
+  <g opacity="0.92" filter="url(#cut)">
+    <polygon points="150,92 158,112 180,114 163,128 168,150 150,138 132,150 137,128 120,114 142,112" fill="#ffbe32"/>
+    <circle cx="816" cy="116" r="16" fill="#ff7fa2"/>
+    <circle cx="776" cy="82" r="9" fill="#48a8eb"/>
+    <path d="M236 96 a20 20 0 0 1 36-8 a25 25 0 0 1 44 8 a17 17 0 0 1 2 34 H240 a17 17 0 0 1 -4-34z" fill="#fffdf8"/>
+  </g>
+
+  <!-- Tall Upright Sky-Blue & Violet Linen Storybook (Center Back) -->
+  <g transform="translate(362 72)" filter="url(#drop)">
+    <rect x="0" y="0" width="292" height="392" rx="22" fill="url(#bookSky)"/>
+    <!-- Spine ridge -->
+    <rect x="0" y="0" width="32" height="392" rx="14" fill="#2c7ec4" opacity="0.45"/>
+    <!-- Cream Page Edge -->
+    <path d="M276 14 h16 a10 10 0 0 1 10 10 v344 a10 10 0 0 1 -10 10 h-16 Z" fill="#fff5e0"/>
+    <!-- Rounded Cream Label Plaque -->
+    <rect x="64" y="64" width="176" height="92" rx="22" fill="#fffaf0" filter="url(#cut)"/>
+    <!-- Rainbow Mini Arch inside Label -->
+    <path d="M112 132 A40 40 0 0 1 192 132" fill="none" stroke="#ff6f61" stroke-width="11" stroke-linecap="round"/>
+    <path d="M124 132 A28 28 0 0 1 180 132" fill="none" stroke="#ffc23c" stroke-width="11" stroke-linecap="round"/>
+    <path d="M136 132 A16 16 0 0 1 168 132" fill="none" stroke="#32c49e" stroke-width="11" stroke-linecap="round"/>
+    <!-- Paper Flower Cutout on Cover -->
+    <g transform="translate(206 286)" filter="url(#cut)">
+      <path d="M0 44 C-16 14 -38 8 -46 -4 C-24 -8 -8 8 0 24 Z" fill="#46cfa9"/>
+      <path d="M0 32 C18 8 38 4 46 -8 C24 -12 8 4 0 20 Z" fill="#2aa885"/>
+      <rect x="-4" y="-26" width="8" height="82" rx="4" fill="#2aa885"/>
+      <g fill="#ff84a1">
+        <circle cx="0" cy="-46" r="16"/>
+        <circle cx="18" cy="-34" r="16"/>
+        <circle cx="11" cy="-14" r="16"/>
+        <circle cx="-11" cy="-14" r="16"/>
+        <circle cx="-18" cy="-34" r="16"/>
+      </g>
+      <circle cx="0" cy="-30" r="12" fill="#ffd23f"/>
+    </g>
+  </g>
+
+  <!-- Pastel Montessori Wooden Rainbow Stacking Arch (Left) -->
+  <g transform="translate(82 222)" filter="url(#drop)">
+    <path d="M22 214 A144 144 0 0 1 310 214" fill="none" stroke="#ff6f61" stroke-width="28" stroke-linecap="round"/>
+    <path d="M50 214 A116 116 0 0 1 282 214" fill="none" stroke="#ffc038" stroke-width="28" stroke-linecap="round"/>
+    <path d="M78 214 A88 88 0 0 1 254 214" fill="none" stroke="#32c49e" stroke-width="28" stroke-linecap="round"/>
+    <path d="M106 214 A60 60 0 0 1 226 214" fill="none" stroke="#48a8eb" stroke-width="28" stroke-linecap="round"/>
+    <path d="M134 214 A32 32 0 0 1 198 214" fill="none" stroke="#9a75f5" stroke-width="28" stroke-linecap="round"/>
+  </g>
+
+  <!-- Stacked Flat Coral & Cream Books (Bottom Left) -->
+  <g transform="translate(68 424)" filter="url(#drop)">
+    <rect x="0" y="34" width="332" height="46" rx="12" fill="url(#bookCoral)"/>
+    <rect x="14" y="46" width="302" height="22" rx="6" fill="#fff5e0"/>
+    <rect x="18" y="0" width="300" height="40" rx="12" fill="#9a75f5"/>
+    <rect x="30" y="10" width="274" height="20" rx="5" fill="#fffaf0"/>
+  </g>
+
+  <!-- Sunny Yellow Ceramic Cup with Rainbow Colored Pencils (Right) -->
+  <g transform="translate(696 198)" filter="url(#drop)">
+    <!-- Rainbow Pencils -->
+    <g transform="rotate(-10 38 110)">
+      <rect x="24" y="42" width="24" height="142" rx="6" fill="#ff6b81"/>
+      <polygon points="24,42 36,6 48,42" fill="#f5d5b0"/>
+      <polygon points="32,18 36,6 40,18" fill="#ff4d6d"/>
+    </g>
+    <g transform="rotate(1 70 110)">
+      <rect x="58" y="28" width="24" height="156" rx="6" fill="#2cc29d"/>
+      <polygon points="58,28 70,-8 82,28" fill="#f5d5b0"/>
+      <polygon points="66,4 70,-8 74,4" fill="#189979"/>
+    </g>
+    <g transform="rotate(11 104 110)">
+      <rect x="92" y="40" width="24" height="144" rx="6" fill="#8b66f2"/>
+      <polygon points="92,40 104,4 116,40" fill="#f5d5b0"/>
+      <polygon points="100,16 104,4 108,16" fill="#6d47d9"/>
+    </g>
+    <!-- Cup Body -->
+    <rect x="8" y="138" width="128" height="156" rx="22" fill="url(#cupGold)"/>
+    <ellipse cx="72" cy="144" rx="64" ry="16" fill="#ffe180"/>
+    <ellipse cx="72" cy="144" rx="52" ry="10" fill="#d99a1e"/>
+  </g>
+
+  <!-- Wooden Cube Block -->
+  <g transform="translate(612 430) rotate(-6)" filter="url(#drop)">
+    <rect width="74" height="74" rx="14" fill="#ecc28b"/>
+    <circle cx="37" cy="37" r="18" fill="#ff7262"/>
+  </g>
+
+  <!-- Three Fanned Colorful Shape Flashcards (Front Center) -->
+  <g transform="translate(216 446)" filter="url(#drop)">
+    <!-- Card 1: Coral Heart -->
+    <g transform="translate(0 18) rotate(-10 66 72)">
+      <rect width="132" height="132" rx="22" fill="#fffdf7"/>
+      <path d="M66 96 C32 72 32 42 52 42 C60 42 64 48 66 54 C68 48 72 42 80 42 C100 42 100 72 66 96 Z" fill="#ff6b81" filter="url(#cut)"/>
+    </g>
+    <!-- Card 2: Marigold Star -->
+    <g transform="translate(124 8) rotate(-1 66 72)">
+      <rect width="132" height="132" rx="22" fill="#fffdf7"/>
+      <polygon points="66,24 77,52 108,54 84,73 91,103 66,87 41,103 48,73 24,54 55,52" fill="#ffc038" filter="url(#cut)"/>
+    </g>
+    <!-- Card 3: Mint & Sky Clover/Flower -->
+    <g transform="translate(248 16) rotate(9 66 72)">
+      <rect width="132" height="132" rx="22" fill="#fffdf7"/>
+      <g fill="#32c49e" filter="url(#cut)">
+        <circle cx="66" cy="46" r="20"/>
+        <circle cx="86" cy="66" r="20"/>
+        <circle cx="66" cy="86" r="20"/>
+        <circle cx="46" cy="66" r="20"/>
+      </g>
+      <circle cx="66" cy="66" r="14" fill="#ffd23f"/>
+    </g>
+  </g>
+</svg>
